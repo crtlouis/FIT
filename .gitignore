@@ -1,0 +1,11 @@
+/dist/
+/work/
+*.user
+*.pdb
+*.log
+*.json
+*.zip
+*.exe
+.vs/
+.env*
+

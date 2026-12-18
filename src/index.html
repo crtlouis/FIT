@@ -1,0 +1,280 @@
+<!doctype html><html lang="fr"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline';media-src https://assets.fit.local; img-src 'self' https://art.fit.invalid https://assets.fit.local data: https://*.steamstatic.com https://*.steamcontent.com">
+<title>FIT</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c0e13;color:#f6f7fa;font:15px "Segoe UI",sans-serif;--mint:#a1ffda;--dim:#989fac;--line:#ffffff13;--side:226px;--pad:clamp(24px,3vw,60px);color-scheme:dark}
+button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button{background:none;border:0;display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:600;transition:.2s;padding:0}button:hover{color:var(--mint)}button:active{scale:.97}svg{width:19px;height:19px;flex-shrink:0;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}small,.dim{color:var(--dim)}small{font-size:13px}aside{background:#101218;position:fixed;inset:0 auto 0 0;width:var(--side);border-right:1px solid var(--line);padding:30px 17px;display:flex;flex-direction:column;overflow:auto}#brand{justify-content:start;padding:0 12px;gap:13px;font-size:27px;font-weight:750;letter-spacing:-1px;margin-bottom:43px}#brand svg{color:var(--mint);width:36px;height:36px;stroke-width:2.1}aside label,.eyebrow{display:block;color:#838998;text-transform:uppercase;letter-spacing:1.8px;font-size:11px;font-weight:700}aside label{margin:32px 13px 15px}nav button,.nav{width:100%;justify-content:start;color:#adb3bf;font-size:14px;padding:13px;border-radius:11px;gap:12px;margin:2px 0}nav button:hover,.nav:hover,.soft:hover,.round:hover{background:#ffffff10}nav button.active{background:#a1ffda11;color:var(--mint)}nav b{margin-left:auto;font-size:12px;font-weight:500;opacity:.8}.bottom{margin-top:auto;padding-top:40px}.bottom small{display:flex;gap:9px;align-items:center;border-top:1px solid var(--line);padding:22px 14px 0;margin-top:12px}.dot{display:inline-block;width:7px;height:7px;border-radius:100%;background:var(--mint);box-shadow:0 0 13px #91ffd88a}
+main{margin-left:var(--side);padding:0 var(--pad) 50px;max-width:2050px}header,.row,.actions,.meta{display:flex;align-items:center;gap:13px}header{height:94px;justify-content:space-between}.search{display:flex;align-items:center;gap:12px;border:1px solid var(--line);background:#15181f;padding:11px 15px;border-radius:13px;width:min(46%,485px);color:var(--dim)}input{border:0;background:transparent;outline:0;min-width:0;width:100%}.search:focus-within{border-color:#a1ffda88}kbd{border:1px solid #ffffff25;border-radius:5px;font:12px "Segoe UI";padding:0 6px}.soft,.primary,select{padding:12px 19px;border-radius:12px;background:#1a1d24;border:1px solid #ffffff17;font-size:14px}.primary{background:var(--mint);color:#08241c;border:0;padding:14px 27px;font-size:16px}.primary:hover{color:#08241c;background:#c5ffea;box-shadow:0 0 28px #93fbd633}.primary svg{fill:currentColor}.round{background:#13161c99;border:1px solid #ffffff32;backdrop-filter:blur(16px);border-radius:50%;width:43px;height:43px}.liked,.liked:hover{color:var(--mint)}.liked svg{fill:currentColor}
+.hero{isolation:isolate;position:relative;overflow:hidden;border-radius:25px;min-height:clamp(325px,28vw,505px);display:flex;align-items:end;padding:clamp(29px,3.2vw,65px);background:linear-gradient(115deg,#182729,#344b50)}.hero:after{content:"";inset:0;position:absolute;border:1px solid #ffffff1a;border-radius:inherit;pointer-events:none;background:radial-gradient(500px circle at var(--x,-500px) var(--y,-500px),#ffffff0d,transparent)}.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#090c12d9,transparent 82%),linear-gradient(0deg,#080b12cb,transparent 74%)}.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;animation:enter .8s ease-out}.hero .eyebrow{color:var(--mint);display:flex;align-items:center;gap:10px}.hero h1{font-size:clamp(38px,4.4vw,82px);letter-spacing:-.048em;line-height:1.08;margin:13px 0;font-weight:750;text-wrap:balance}.caption{max-width:79%;animation:up .42s ease}.meta{font-size:14px;color:#e0e3e7;gap:10px;flex-wrap:wrap}.meta i{height:3px;width:3px;border-radius:50%;background:#c9cfd9}.actions{margin-top:27px;gap:10px}.actions .soft{height:48px;background:#ffffff14;backdrop-filter:blur(15px)}.actions .soft:hover{background:#ffffff26}.controls{position:absolute;right:28px;bottom:30px}.controls small{color:white;letter-spacing:2px;margin-right:5px}.head{display:flex;align-items:center;justify-content:space-between;margin:33px 0 21px;gap:10px}h2{font-size:25px;letter-spacing:-.7px;margin:0}h2 small{margin-left:8px;font-weight:500;letter-spacing:0}select{font-size:13px;padding:9px 12px;outline:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(clamp(220px,17vw,335px),1fr));gap:26px 19px}.card{position:relative;min-width:0;animation:up .4s backwards}.tile{width:100%;display:block;text-align:left}.art{position:relative;overflow:hidden;border-radius:15px;aspect-ratio:2.05;display:grid;place-items:center;background:radial-gradient(circle at 75% 0%,hsl(var(--h) 40% 36%),transparent 90%),#1d202a;font-size:21px;padding:0 14px;text-align:center}.art img{position:absolute;width:100%;height:100%;object-fit:cover;transition:transform .5s}.art:after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px #ffffff18;background:radial-gradient(230px circle at var(--x,-300px) var(--y,-300px),#ffffff24,transparent)}.card:hover img{transform:scale(1.055)}.card:hover .art{box-shadow:0 0 0 1px #a1ffdaaa}.card strong{display:block;margin:11px 0 4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}.card small{display:flex;align-items:center;gap:7px;font-weight:400}.card svg{width:15px;height:15px}.card .round{position:absolute;right:10px;top:10px;width:32px;height:32px;opacity:0}.card:hover .round,.card .liked,.card:focus-within .round{opacity:1}.quick{position:absolute;bottom:2px;right:0;color:var(--mint);font-size:13px}
+.tabs{display:flex;border-bottom:1px solid var(--line);gap:30px;margin:15px 0 25px}.tabs button{padding:17px 0;color:var(--dim);border-bottom:2px solid transparent}.tabs .active{color:var(--mint);border-color:currentColor}.tabs .refresh{margin-left:auto}.content{max-width:1050px;line-height:1.65;overflow-wrap:anywhere}.content p{color:#c3c9d2;white-space:pre-line}.content h3{margin:0 0 8px;font-size:19px}.panel{padding:20px 24px;background:#15181f;border:1px solid var(--line);border-radius:17px;margin:14px 0}.link{color:var(--mint);font-size:14px}.fields{display:flex;gap:18px 40px;flex-wrap:wrap;margin:23px 0}.fields small{display:block}.empty{text-align:center;padding:70px 10px}.empty p{color:var(--dim)}#toast{position:fixed;bottom:35px;left:50%;transform:translateX(-50%);background:#252b36;border:1px solid #ffffff25;border-radius:15px;padding:16px 25px;box-shadow:0 15px 50px #0008;z-index:5;animation:enter .25s}dialog{border:1px solid #ffffff20;background:#181c24;border-radius:20px;width:440px;padding:28px}dialog::backdrop{background:#05070bc9;backdrop-filter:blur(6px)}dialog input{background:#0d1016;border-radius:8px;margin:7px 0 20px;padding:13px}dialog p{line-height:1.5;color:var(--dim)}dialog h2{margin-bottom:20px}::-webkit-scrollbar{width:8px}::-webkit-scrollbar-thumb{background:#303641;border-radius:8px}
+@keyframes enter{from{opacity:.3;scale:1.035}}@keyframes up{from{opacity:0;translate:0 9px}}@media(max-width:1100px){body{--side:191px}aside{padding:25px 9px}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.controls small{display:none}.controls{right:18px;bottom:29px;gap:6px}.actions .soft{padding:10px}.caption{max-width:90%}.tabs{gap:18px}}@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.controls{top:19px;bottom:auto}.hero h1{font-size:36px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+body{--fg:#f9f9fb;--dim:#a4a5ae;--surface:color-mix(in srgb,var(--bg),var(--fg) 5%);--raised:color-mix(in srgb,var(--bg),var(--fg) 9%);--line:color-mix(in srgb,var(--fg) 11%,transparent);--side:clamp(222px,14vw,320px);--pad:clamp(28px,2.7vw,86px);--radius:18px;--unit:calc(clamp(16px, .94vw, 29px)*var(--scale));font:var(--unit) "Segoe UI Variable Text","Segoe UI",sans-serif;background:radial-gradient(ellipse at 38% -25%,color-mix(in srgb,var(--accent) 8%,transparent),transparent 58%) fixed,var(--bg);color:var(--fg);text-rendering:optimizeLegibility;min-height:100vh}
+body.light{--fg:#15161e;--dim:#525668;color-scheme:light}
+body[data-shape=sharp]{--radius:4px}body[data-shape=glass]{--radius:26px;background:radial-gradient(ellipse at 15% 15%,color-mix(in srgb,var(--accent) 18%,transparent),transparent 60%) fixed,radial-gradient(ellipse at 90% 80%,#8c6df92b,transparent 58%) fixed,var(--bg)}
+[data-shape=glass] aside,[data-shape=glass] .card{background:color-mix(in srgb,var(--fg) 5%,transparent);backdrop-filter:blur(20px)}
+[data-shape=glass] .card{padding:9px 9px 14px;border:1px solid var(--line);border-radius:calc(var(--radius) + 8px)}
+[data-shape=glass] .quick{right:15px;bottom:15px}[data-shape=glass] .card .round{top:18px;right:18px}
+main{max-width:none}aside{background:color-mix(in srgb,var(--bg),var(--fg) 2%);padding:clamp(22px,1.8vw,48px) 1.05vw;gap:0}#brand{margin:0 0 clamp(32px,3vw,75px);padding-left:1vw}#brand .logo,.logo{width:clamp(79px,5.5vw,160px);height:auto;color:var(--mint);fill:currentColor;stroke:none}
+nav button,.nav{font-size:.92em;padding:.91em .85em;margin:3px 0;border-radius:min(13px,var(--radius));color:var(--dim);gap:.8em}nav button.active,.segments .chosen{background:color-mix(in srgb,var(--accent) 13%,transparent);color:var(--mint)}nav b{font-size:.84em;font-weight:600}aside label,.eyebrow{font-size:.7em;color:var(--dim)}.bottom{padding-top:12px}.bottom small{padding:1.35em .6em 0;font-size:.81em}
+svg{width:1.22em;height:1.22em}header{height:clamp(82px,5.8vw,166px);gap:1em}.search{margin-right:auto;max-width:38vw;width:31em;padding:.75em 1em}.search,.soft,select,.panel,dialog,#settings input:not([type=color]),.segments{background:var(--surface);color:var(--fg);border-color:var(--line);border-radius:min(14px,var(--radius))}input::placeholder,.search svg{color:var(--dim)}.search:focus-within{border-color:var(--mint)}.soft,select{font-size:.9em;padding:.82em 1.2em}.soft:hover,.nav:hover,nav button:hover,#tools button:hover{background:var(--raised);color:var(--mint)}#tools{display:flex;border-left:1px solid var(--line);padding-left:.65em;gap:.08em}#tools button{padding:.68em;color:var(--dim);border-radius:10px}#tools #wexit:hover{color:white;background:#d7384e}header>button:first-child:not(.soft){margin-right:auto}
+.hero{min-height:clamp(335px,min(29vw,44vh),900px);padding:clamp(32px,3.3vw,120px);border-radius:calc(var(--radius)*1.25);color:#fff;background:linear-gradient(120deg,#15191d,color-mix(in srgb,var(--accent) 30%,#222))}.hero:before{background:linear-gradient(90deg,rgba(6,8,11,.83),rgba(7,9,13,.34) 42%,transparent 77%),linear-gradient(0deg,#070809bf,transparent 60%)}.hero img{object-position:center 42%}.hero .eyebrow{color:#fff;font-size:.72em;letter-spacing:.18em}.dot{background:var(--accent);box-shadow:0 0 15px var(--accent);width:.55em;height:.55em}.hero h1{font-family:"Segoe UI Variable Display","Segoe UI",sans-serif;font-size:clamp(2.4em,4.4vw,5em);font-weight:770;line-height:1.04;letter-spacing:-.043em;margin:.2em 0 .28em;overflow-wrap:anywhere}.meta{font-size:.96em}.caption{max-width:73%}.actions{margin-top:1.65em;gap:.72em}.primary,.actions .soft,.actions .round{font-size:1em;height:3.1em;padding:0 1.52em;border-radius:min(var(--radius),14px)}.primary,.primary:hover{color:var(--ink);background:var(--accent);font-weight:700}.primary:hover{box-shadow:0 0 28px color-mix(in srgb,var(--accent) 27%,transparent);filter:brightness(1.09)}.actions .soft{color:#fff;border-color:#fff3}.actions .round{padding:0;width:3.1em;border-radius:50%}.round{color:#fff;width:2.6em;height:2.6em}.round.liked{color:var(--accent)}.controls{bottom:clamp(28px,3.3vw,120px);right:2.6vw;gap:.55em}.controls small{font-size:.78em}.strip{display:flex;gap:.55vw;margin-right:.65em}.strip button{width:clamp(66px,5vw,160px);aspect-ratio:1.75;position:relative;overflow:hidden;border-radius:min(9px,var(--radius));color:#fff;font-size:.61em;background:#1a1e26;opacity:.72}.strip button.selected{outline:2px solid var(--accent);outline-offset:3px;opacity:1}.strip button:hover{opacity:1;transform:translateY(-3px)}.strip img{position:absolute;width:100%;height:100%;object-fit:cover;animation:none;z-index:auto}
+h2{font-size:1.57em;letter-spacing:-.035em}h2 small{font-size:.53em;vertical-align:middle;background:var(--surface);padding:.35em .8em;border:1px solid var(--line);border-radius:2em}small{font-size:.84em}.head{margin:1.75em 0 1.25em}.head select{font-size:.85em;padding:.66em .9em}.segments{display:flex;border:1px solid var(--line);padding:3px;gap:3px}.segments button{color:var(--dim);border-radius:min(10px,var(--radius));padding:.46em .77em;font-size:.9em}.grid{--width:clamp(245px,17vw,590px);grid-template-columns:repeat(auto-fill,minmax(min(100%,calc(var(--width)*var(--density))),1fr));gap:1.65em 1.25em}.art{border-radius:var(--radius);aspect-ratio:2.13;font-size:1.18em;color:white}.card:hover .art{box-shadow:0 0 0 2px var(--accent)}.card strong{font-size:1.02em;margin:.64em 0 .25em}.card small{font-size:.82em}.card .quick{font-size:.82em}.card svg{width:1.1em;height:1.1em}.card .round{width:2.1em;height:2.1em}
+[data-layout=poster] .grid{--width:clamp(165px,11vw,370px)}[data-layout=poster] .art{aspect-ratio:2/3}[data-layout=cinema] .grid{--width:clamp(340px,24vw,800px)}[data-layout=cinema] .art{aspect-ratio:2.45}.content{max-width:68em}.content p{color:var(--fg);opacity:.85}.content h3{font-size:1.18em}.link{font-size:.92em}#toast{color:white}
+#settings{position:fixed;inset:0 0 0 auto;margin:0;height:100dvh;max-height:none;width:clamp(410px,27vw,640px);padding:1.65em 1.55em;border-radius:0;background:var(--bg);border-left:1px solid var(--line);font-size:clamp(16px,.96vw,23px);box-shadow:-14px 0 70px #0005}#settings[open]{animation:slide .28s ease-out}#settings::backdrop{background:#04050a45;backdrop-filter:none}.heading,.foot,.toggle,.colors,.colors label{display:flex;align-items:center;justify-content:space-between}h4{margin:1.6em 0 .85em;font-size:.9em}.presets{display:grid;grid-template-columns:repeat(3,1fr);gap:.75em}.preset{display:flex;flex-direction:column;gap:.4em;font-size:.8em}.preset span{width:100%;border-radius:11px;border:1px solid #9995;aspect-ratio:1.85;position:relative;overflow:hidden}.preset i{position:absolute;inset:0;background:radial-gradient(circle at 75% 100%,currentColor,transparent 65%);opacity:.55}.preset b{position:absolute;bottom:22%;left:13%;height:16%;width:35%;border-radius:3px;background:currentColor}.preset.chosen span{outline:2px solid var(--mint);outline-offset:2px}.colors{margin:1.3em 0;gap:12px}.colors label{flex:1;background:var(--surface);padding:.5em .8em;border-radius:10px;font-size:.88em}.colors input{height:2.2em;width:2.6em;margin:0;padding:0;cursor:pointer;background:none}.colors input::-webkit-color-swatch{border:0;border-radius:6px}#settings .segments button{flex:1;font-size:.8em;padding:.8em .4em;gap:5px}.slider,.toggle{font-size:.9em;font-weight:600;margin-top:1.55em}.slider{display:block}.slider output{float:right;color:var(--mint)}#settings input{accent-color:var(--accent);cursor:pointer}#settings input[type=range]{margin:1em 0 0;padding:0;height:6px}#settings input[type=checkbox]{margin:0;width:1.4em;height:1.4em}.foot{border-top:1px solid var(--line);padding-top:1.25em;margin-top:1.6em;font-size:.9em}
+#intro{position:fixed;inset:0;z-index:90;pointer-events:none;background:radial-gradient(ellipse at 50% 54%,color-mix(in srgb,var(--accent) 12%,var(--bg)),var(--bg) 62%);display:flex;flex-direction:column;align-items:center;justify-content:center;animation:vanish .5s 1.28s both}#intro .logo{width:clamp(160px,14vw,440px);animation:reveal 1.25s cubic-bezier(.15,.83,.2,1) both}#intro:before,#intro:after{content:"";position:absolute;height:140vh;width:6vw;background:linear-gradient(transparent,var(--accent),transparent);opacity:0;animation:sweep 1.12s .05s ease-in-out;transform:skew(-20deg)}#intro:after{animation-delay:.15s;width:1vw}.track{margin-top:3vh;width:clamp(160px,14vw,440px);height:3px;background:var(--line);overflow:hidden}.track:before{content:"";display:block;width:100%;height:100%;background:var(--mint);animation:load 1.2s ease both;transform-origin:left}
+@keyframes slide{from{transform:translateX(100%)}}@keyframes reveal{0%{opacity:0;translate:-6vw;filter:blur(12px);clip-path:inset(0 100% 0 0)}65%,100%{clip-path:inset(0);opacity:1;translate:0;filter:none}}@keyframes load{from{transform:scaleX(0)}}@keyframes sweep{0%{translate:-56vw}50%{opacity:.13}100%{translate:56vw}}@keyframes vanish{to{opacity:0;visibility:hidden}}
+.still *,.still *:before,.still *:after{animation:none!important;transition:none!important}
+@media(max-width:1450px){.strip{display:none}}@media(max-width:1180px){body{--side:192px}nav button,.nav{padding:.8em .55em;font-size:.84em}header{gap:7px}.search{width:32vw}.grid{--width:210px}.controls small{display:none}.head .row{gap:5px}}@media(max-width:1000px){body{--side:165px;--pad:17px}nav button,.nav{font-size:13px;gap:5px}.controls{top:20px;bottom:auto}.caption{max-width:100%}.search{width:28vw}header .soft{font-size:13px;padding:12px}.actions{font-size:15px}#tools button{padding:7px}.head h2 small{display:none}.tabs{gap:10px;font-size:14px}.head{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+
+#addBox{width:min(530px,95vw);max-height:88vh;overflow:auto}#addBox .heading{margin-bottom:20px}#addBox .nav{background:var(--raised);margin:9px 0;color:var(--fg);text-align:left}#addBox .nav:hover{color:var(--mint)}#addBox small{display:block;color:var(--dim);margin-top:5px;font-weight:400}#choices{max-height:40vh;overflow:auto}#addBox input{background:var(--raised);color:var(--fg)}.badgeArt{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.45em;position:absolute;inset:0;background:radial-gradient(ellipse at 50% 5%,color-mix(in srgb,var(--tone),#10121b 38%),#11131d 96%);color:white;font-size:.95em;font-weight:700}.art .badgeArt img,.strip .badgeArt img{position:static;height:48%;max-width:70%;width:auto;object-fit:contain;filter:drop-shadow(0 5px 12px #0005)}.strip .badgeArt{font-size:0}.hero .badgeArt{z-index:-2;align-items:flex-end;padding-right:12%;font-size:0}.hero .badgeArt img{position:static;width:32%;height:72%;object-fit:contain;filter:drop-shadow(0 10px 24px #0006)}[data-layout=poster] .art .badgeArt{font-size:.77em;padding:8px}.art .badgeArt{padding:10px}.art .badgeArt img{border-radius:8%}.card .quick{gap:4px}aside nav button{gap:.65em}.forget{margin-top:25px;display:block;color:var(--dim)}
+#manage{width:min(780px,91vw);max-height:85vh;padding:0;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg)}#manage .heading{padding:1.35em 1.65em;position:sticky;top:0;background:var(--bg);z-index:2;border-bottom:1px solid var(--line)}#manage .heading h2{margin:0 auto 0 0}#manage .heading{gap:1em}#mBody{padding:1.3em 1.65em}#mBody p{margin:0 0 1em;color:var(--dim);line-height:1.5}#mBody h3{margin:1.3em 0 .45em;font-size:1.05em}.updateRow{display:flex;align-items:center;gap:1em;padding:.95em 0;border-bottom:1px solid var(--line)}.updateRow>div{flex:1;overflow-wrap:anywhere}.updateRow small{display:block;margin-top:.3em}.updateRow button{font-size:.86em}.updateRow progress{display:block;margin-top:.5em;accent-color:var(--accent);height:7px;max-width:90%}.updateRow .dot{flex:none}.updatePill{position:absolute;left:9px;top:9px;padding:.42em .77em;border-radius:20px;background:var(--accent);color:var(--ink);font-size:.73em;box-shadow:0 3px 12px #0005}.updatePill[hidden]{display:none}#updateNav b,#removedNav b{margin-left:auto;font-size:.88em;color:var(--mint)}#removedNav[hidden]{display:none}button.danger{color:#ff9797;background:#8b253326}.light button.danger{color:#8e1226}#manage .foot{margin-top:1em}#manage .primary{font-size:.9em}#manage .link{margin:0 0 .6em}.bottom{flex-shrink:0}@media(max-height:920px){aside{padding-block:14px}#brand{margin-bottom:20px}aside label{margin:14px 12px 9px}aside nav button,aside .nav{padding:.62em .7em;margin:1px 0}.bottom small{display:none}}@media(max-width:1100px){#updateNav,#removedNav{font-size:13px}} 
+/*pccss*/</style>
+<div id="intro"><svg class="logo" viewBox="0 0 124 48" aria-label="FIT"><path d="M12 3H56L52 15H8ZM19 19H48L44 30H28L23 45H10ZM62 3H78L64 45H48ZM83 3H124L120 15H107L97 45H81L91 15H79Z"/></svg><div class="track"></div></div><div id="wall"></div><aside><button id="brand" onclick="go('Accueil')"><svg class="logo" viewBox="0 0 124 48" aria-label="FIT"><path d="M12 3H56L52 15H8ZM19 19H48L44 30H28L23 45H10ZM62 3H78L64 45H48ZM83 3H124L120 15H107L97 45H81L91 15H79Z"/></svg></button><nav></nav><button class="nav" id="updateNav" onclick="updates()"></button><button class="nav" id="removedNav" onclick="removed()" hidden></button><div class="bottom"><button class="nav" id="profileNav" onclick="go('Profil')"></button><button class="nav" id="custom" onclick="settings()"></button><button class="nav" id="scan"></button><small><span class="dot"></span>Bibliothèque locale</small></div></aside>
+<main><header></header><div id="view"></div></main><div hidden id="toast"></div>
+<dialog><form><h2>Modifier la fiche</h2><label>Nom du jeu<input id="gameName" required maxlength="100"></label><label>Identifiant Steam facultatif<input id="app" inputmode="numeric" pattern="[1-9][0-9]{0,9}" placeholder="Ex. 367520"></label><p>L’identifiant visible dans l’adresse de la boutique Steam sert à charger les images, les avis et les annonces. Le fichier lancé reste le même.</p><div class="row"><button class="primary">Enregistrer</button><button type="button" class="soft" onclick="$('dialog').close()">Annuler</button></div></form></dialog>
+<dialog id="addBox"></dialog><dialog id="manage"><div class="heading"></div><div id="mBody"></div></dialog><dialog id="lightbox"></dialog><dialog id="settings"></dialog><script>
+const $=q=>document.querySelector(q),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),send=(action,id='',args={})=>chrome.webview.postMessage({action,id,...args})
+const paths={grid:'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',heart:'M12 21 3.6 12.6C-2 6.2 6 0 12 6.6 18 0 26 6.2 20.4 12.6Z',clock:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0 M12 6v6l4 2',pc:'M3 3h18v13H3z M12 16v5 M8 21h8',steam:'M2 14l6 3 6-9a4 4 0 1 1 3 5l-6 6a3 3 0 0 1-5-1 M15 9a2 2 0 1 0 4 0 2 2 0 1 0-4 0 M7 16a2 2 0 1 1 4 2',epic:'M4 3h16v15l-8 4-8-4z M9 7h6 M9 11h5 M9 15h6',refresh:'M20 10a8 8 0 1 0-1 7 M20 4v6h-6',search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0 M15 15l6 6',plus:'M12 4v16 M4 12h16',play:'M6 4l13 8-13 8Z',left:'M15 5l-7 7 7 7',right:'M9 5l7 7-7 7',back:'M21 12H3 M10 5l-7 7 7 7',out:'M6 18 18 6 M7 6h11v11'}
+const icon=n=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+paths[n]+'"/></svg>',platform={'Steam':'steam','Epic Games':'epic','Riot Games':'riot','Xbox / Store':'xbox','Local':'pc'},save=()=>localStorage.orbit=JSON.stringify(prefs)
+let games=[],prefs=JSON.parse(localStorage.orbit||'{}'),page='Bibliothèque',query='',index=0,current=null,tab='about',sort=prefs.sort||'Nom',data={},busy={},timer,scroll=0,epicReady=true
+const pref=g=>prefs[g.id]??={},nameOf=g=>pref(g).title||g.name,appOf=g=>pref(g).app??g.app??'',info=g=>data[appOf(g)]||{},about=g=>info(g).about||{},date=t=>new Date(t*1000).toLocaleDateString(locale,{day:'numeric',month:'long',year:'numeric'}),clean=s=>esc((s||'').replace(/<[^>]*>|\[\/?[^\]]+\]|\{STEAM_CLAN_IMAGE\}\S+/g,'').trim())
+function toast(t){clearTimeout(timer);$('#toast').textContent=t;$('#toast').hidden=false;timer=setTimeout(()=>$('#toast').hidden=true,4200)}
+function match(g,p){if(p=='Accueil')p='Bibliothèque';if(pref(g).hidden)return false;return p=='Bibliothèque'||g.platform==p||p=='Favoris'&&pref(g).fav||p=='Récents'&&pref(g).last}
+function oldNav(){
+ refreshTools()
+ $('nav').innerHTML=['Bibliothèque','Favoris','Récents',...Object.keys(platform)].map((p,i)=>(i==3?'<label>Plateformes</label>':'')+'<button class="'+(page==p?'active':'')+'" onclick="go(\''+p+'\')">'+icon(['grid','heart','clock'][i]||platform[p])+p+'<b>'+games.filter(g=>match(g,p)).length+'</b></button>').join('')
+}
+function go(p){collectionFilter="";current=null;page=p;query='';index=0;render();window.scrollTo(0,0)}
+function back(){current=null;render();window.scrollTo(0,scroll)}
+function fav(i){let p=pref(games[i]);p.fav=!p.fav;save();nav();if(page=='Accueil'&&!current)homePage();else if(page=='Favoris'&&!current){index=0;showList();}else document.querySelectorAll('.f'+i).forEach(b=>b.classList.toggle('liked',p.fav))}
+function heart(g){return '<button title="Favori" aria-label="Favori" class="round f'+g.i+(pref(g).fav?' liked':'')+'" onclick="fav('+g.i+')">'+icon('heart')+'</button>'}
+function play(i){send('play',games[i].id,{options:pref(games[i]).options||''})}
+
+function featured(){return games.filter(g=>match(g,page)).sort((a,b)=>(pref(b).last||0)-(pref(a).last||0)||Number(b.app=='1245620')-Number(a.app=='1245620')||Number(!!b.hero)-Number(!!a.hero))}
+function move(d){let a=featured();index=(index+d+a.length)%a.length;if(page=='Accueil')return homePage();$('.hero').outerHTML=banner(a[index])}
+function banner(g){
+ let a=about(g),tags=[...(seconds(g)>0?[timeFmt(seconds(g))]:[]),...(running.includes(g.id)?['En cours']:[]),g.platform,...(a.genres||[]).slice(0,2).map(x=>x.description),g.gb?g.gb.toLocaleString(locale)+' Go':''].filter(Boolean)
+ return '<section class="hero">'+art(g,true)+'<div class="caption"><div class="eyebrow"><span class="dot"></span>'+(current?'Fiche du jeu':pref(g).last?'Joué récemment':'À la une')+'</div><h1>'+esc(nameOf(g))+'</h1><div class="meta">'+icon(platform[g.platform])+tags.map(esc).join('<i></i>')+'</div><div class="actions"><button class="primary" onclick="play('+g.i+')">'+icon('play')+'Jouer</button>'+(current?'':'<button class="soft" onclick="openGame('+g.i+')">Voir la fiche</button>')+heart(g)+'</div></div>'+(!current&&featured().length>1?'<div class="controls row">'+strip()+'<small>'+String(index+1).padStart(2,'0')+' / '+featured().length+'</small><button aria-label="Précédent" class="round" onclick="move(-1)">'+icon('left')+'</button><button aria-label="Suivant" class="round" onclick="move(1)">'+icon('right')+'</button></div>':'')+'</section>'
+}
+function showList(){
+ if(!current&&special())return;
+ let a=games.filter(g=>match(g,page)&&inCollection(g)&&nameOf(g).toLowerCase().includes(query.trim().toLowerCase()))
+ a.sort((x,y)=>(page=='Récents'||sort=='Dernier lancement'?(pref(y).last||0)-(pref(x).last||0):sort=='Plateforme'?x.platform.localeCompare(y.platform):0)||nameOf(x).localeCompare(nameOf(y),'fr'))
+ let top=collectionFilter?'':featured()[index]||featured()[0]
+ $('#view').innerHTML=(top&&!query?banner(top):'')+libraryTools()+'<div class="head"><h2>'+esc(query?'Résultats':page=='Bibliothèque'?'Tous les jeux':page)+'<small>'+a.length+' jeu'+(a.length>1?'x':'')+'</small></h2>'+'<div class="row">'+layoutButtons()+(page=='Récents'?'':'<select aria-label="Trier par" onchange="sort=prefs.sort=this.value;save();showList()">'+['Nom','Plateforme','Dernier lancement'].map(t=>'<option '+(sort==t?'selected':'')+'>'+t+'</option>').join('')+'</select>')+'</div></div>'+(a.length?'<div class="grid">'+a.map((g,i)=>'<div class="card" style="--h:'+g.i*47+';animation-delay:'+Math.min(i*23,300)+'ms"><button class="tile" onclick="openGame('+g.i+')"><div class="art" id="a'+g.i+'">'+art(g)+'</div><strong>'+esc(nameOf(g))+'</strong><small>'+icon(platform[g.platform])+g.platform+'</small></button>'+heart(g)+'<button class="updatePill" data-game="'+g.i+'" onclick="updates()" '+(pending(g)?'':'hidden')+'>Mise à jour</button><button class="quick" onclick="play('+g.i+')">'+icon('play')+'Jouer</button></div>').join('')+'</div>':'<div class="empty"><h2>Aucun jeu ici</h2><p>'+(query?'Essaie un autre titre.':page=='Favoris'?'Clique sur le cœur d’un jeu pour le retrouver ici.':page=='Récents'?'Tes prochains lancements apparaîtront ici.':'Ajoute un fichier .exe ou actualise ta bibliothèque.')+'</p></div>')
+}
+function render(){
+ nav();$('header').innerHTML=current?'<button onclick="back()">'+icon('back')+'Retour</button>'+(current.platform=='Steam'?'':'<button class="soft" onclick="edit()">Modifier la fiche</button>'):'<label class="search">'+icon('search')+'<input type="search" placeholder="Rechercher un jeu…" value="'+esc(query)+'" oninput="query=this.value;showList()"><kbd>Ctrl K</kbd></label><button class="soft" onclick="addMenu()">'+icon('plus')+'Ajouter un jeu</button>'
+ if(current)$('header').insertAdjacentHTML('beforeend','<button class="soft danger" onclick="forget()">Retirer de FIT</button>')
+ $('header').insertAdjacentHTML('beforeend',(current?'':headerPC())+toolsBar())
+ if(!current)return showList()
+ $('#view').innerHTML=banner(current)+'<div class="tabs"></div><div class="content"></div>';content();dynamic(current)
+}
+function officialPage(){send('official',current.id)}
+let signals={},checked=''
+const pending=g=>signals[g.id]?.pending&&!pref(g).hidden,visible=()=>games.filter(g=>!pref(g).hidden),hiddenGames=()=>games.filter(g=>pref(g).hidden)
+paths.download='M12 3v12 M6 9l6 6 6-6 M4 16v4h16v-4'
+paths.undo='M4 10a8 8 0 1 1 1 7 M4 4v6h6'
+function refreshTools(){
+ let count=games.filter(pending).length,removedCount=hiddenGames().length
+ $('#updateNav').innerHTML=icon('download')+'Mises à jour<b>'+(count||'')+'</b>'
+ $('#removedNav').hidden=!removedCount
+ $('#removedNav').innerHTML=icon('undo')+'Jeux retirés<b>'+removedCount+'</b>'
+ document.querySelectorAll('.updatePill').forEach(el=>{let g=games[+el.dataset.game];el.hidden=!g||!pending(g)})
+}
+function manage(mode,title,html){
+ let d=$('#manage');d.dataset.mode=mode
+ $('#manage .heading').innerHTML='<h2>'+title+'</h2>'+(mode=='updates'?'<button title="Relire les fichiers Steam" onclick="send(\'status\')">'+icon('refresh')+'</button>':'')+'<button aria-label="Fermer" onclick="closeManage()">'+icon('exit')+'</button>'
+ $('#mBody').innerHTML=html
+ if(!d.open)d.showModal()
+ d.scrollTop=0
+}
+function closeManage(){$('#manage').close()}
+function forget(){
+ let g=current
+ manage('remove','Retirer de FIT','<p>Retirer <strong>'+esc(nameOf(g))+'</strong> de la bibliothèque ? Le jeu restera installé sur ton PC.</p><p>'+(g.manual?'Pour le retrouver, utilise « Ajouter un jeu ».':'Tu pourras le restaurer dans « Jeux retirés », même après une nouvelle détection.')+'</p><div class="foot"><button class="soft" onclick="closeManage()">Annuler</button><button class="primary" onclick="confirmRemoval()">Retirer de FIT</button></div>')
+}
+function confirmRemoval(){
+ let g=current;closeManage()
+ if(g.manual){send('forget',g.id);return}
+ pref(g).hidden=true;save();go('Bibliothèque');toast(nameOf(g)+' a été retiré de FIT.')
+}
+function removed(){
+ let rows=hiddenGames().map(g=>'<div class="updateRow">'+icon(platform[g.platform])+'<div>'+esc(nameOf(g))+'<small>'+esc(g.platform)+'</small></div><button class="soft" onclick="restore('+g.i+')">Restaurer</button></div>')
+ manage('hidden','Jeux retirés','<p>Ces jeux restent installés et ne réapparaissent pas lors de la détection automatique.</p>'+rows.join(''))
+}
+function restore(i){
+ let g=games[i];delete pref(g).hidden;save();go('Bibliothèque');if(hiddenGames().length)removed();else closeManage();toast(nameOf(g)+' a été restauré.')
+}
+function receiveStatus(rows){
+ let previous=signals
+ signals=Object.fromEntries(rows.map(x=>[x.id,x]))
+ checked=new Date().toLocaleTimeString('fr-FR')
+ for(let g of games){let s=signals[g.id];if(s?.known&&s.build)g.version=s.build}
+ refreshTools();detailState();if(!current&&page=="Accueil")updateHomeStatus()
+ if($('#manage').open&&$('#manage').dataset.mode=='updates')drawUpdates()
+ else if(games.some(g=>pending(g)&&previous[g.id]?.known&&!previous[g.id]?.pending))inform('Steam signale une nouvelle mise à jour.')
+}
+function updateAction(i){closeManage();send('update',games[i].id)}
+function javaGame(g){return g.platform=='Xbox / Store'&&g.name.includes('Java Edition')}
+function updateButton(g){
+ let label={'Steam':'Téléchargements Steam','Epic Games':'Vérifier avec Epic','Riot Games':'Ouvrir Riot Client','Xbox / Store':javaGame(g)?'Ouvrir Minecraft Launcher':'Ouvrir le Microsoft Store'}[g.platform]
+ return label?'<button class="soft" onclick="updateAction('+g.i+')">'+label+icon('out')+'</button>':''
+}
+function detailState(){
+ let el=$('#detailState');if(!el||!current)return
+ let s=signals[current.id]
+ el.textContent=current.platform!='Steam'?'Vérification dans le client officiel.':!s?.known?'État Steam indisponible.':s.pending?'Mise à jour signalée par Steam.':'Aucune mise à jour signalée localement.'
+}
+function updates(){manage('updates','Mises à jour','');drawUpdates();send('status')}
+function drawUpdates(){
+ let list=visible(),steam=list.filter(g=>g.platform=='Steam'),waiting=steam.filter(pending),unknown=steam.filter(g=>!signals[g.id]?.known).length
+ let fmt=n=>(n>=1e9?n/1e9:n/1e6).toLocaleString('fr-FR',{maximumFractionDigits:2})+(n>=1e9?' Go':' Mo')
+ let html='<p>FIT relit les fichiers locaux toutes les 30 secondes. Ouvre Steam pour obtenir les dernières informations et gérer les téléchargements.</p>'
+ if(steam.length){
+ html+='<div class="row"><strong style="flex:1">Steam · '+waiting.length+' en attente</strong>'+updateButton(steam[0])+'</div><small>Dernière lecture à '+(checked||'…')+(unknown?' · '+unknown+' état(s) indisponible(s)':'')+'</small>'
+ for(let g of waiting){
+ let s=signals[g.id],progress=s.size>0&&s.done>=0&&s.done<=s.size
+ html+='<div class="updateRow"><span class="dot"></span><div>'+esc(nameOf(g))+'<small>'+(progress?fmt(s.done)+' sur '+fmt(s.size):'Mise à jour demandée')+'</small>'+(progress?'<progress max="'+s.size+'" value="'+s.done+'"></progress>':'')+'</div><button class="link" onclick="closeManage();openGame('+g.i+')">Voir la fiche</button></div>'
+ }
+ }
+ html+='<h3>Autres plateformes</h3><p>Le résultat de la vérification et l’installation s’affichent dans chaque client.</p>'
+ function row(g,title,desc){if(g)html+='<div class="updateRow">'+icon(platform[g.platform])+'<div>'+esc(title)+'<small>'+desc+'</small></div>'+updateButton(g)+'</div>'}
+ for(let g of list.filter(g=>g.platform=='Epic Games'))row(g,nameOf(g),'Epic Games')
+ row(list.find(g=>g.platform=='Riot Games'),'Riot Games','Certains jeux terminent la mise à jour dans leur propre client.')
+ row(list.find(javaGame),'Minecraft Java','Choisis ta version dans le lanceur.')
+ row(list.find(g=>g.platform=='Xbox / Store'&&!javaGame(g)),'Xbox / Store','Téléchargements et mises à jour')
+ if(list.some(g=>g.platform=='Local'))html+='<p style="margin-top:1.3em">Pour les jeux locaux, utilise le programme de mise à jour de l’éditeur. Les annonces Steam ne permettent pas de vérifier leur version.</p>'
+ $('#mBody').innerHTML=html
+}
+
+let choices=[]
+function addMenu(){
+ let box=$('#addBox')
+ box.innerHTML=' <div class="heading"><h2>Ajouter un jeu</h2><button aria-label="Fermer" onclick="this.closest(\'dialog\').close()">'+icon('exit')+'</button></div>'+[['add','Fichier ou raccourci','Sélectionne un ou plusieurs fichiers .exe ou .lnk sur ton PC.'],['folderImport','Importer un dossier','Choisir les jeux à ajouter après analyse.'],['broken','Réparer les chemins','Retrouver un jeu déplacé.'],['choices','Xbox et Microsoft Store','Choisis une application installée depuis Windows.'],['scan','Rechercher les jeux','Actualise Steam, Epic Games, Riot Games et Minecraft.']].map(([k,n,t])=>'<button class="nav" onclick="pick(\''+k+'\')">'+icon(k=='scan'?'refresh':k=='add'?'pc':'xbox')+'<span>'+n+'<small>'+t+'</small></span></button>').join('')+'<div id="storeList"></div>'
+ box.showModal()
+}
+function pick(k){
+ if(k=='choices')$('#storeList').innerHTML='<input aria-label="Rechercher une application" placeholder="Rechercher une application…" oninput="showChoices(this.value)"><div id="choices">Chargement…</div>'
+ else $('#addBox').close()
+ send(k)
+}
+function showChoices(q){
+ let el=$('#choices');if(!el)return
+ el.innerHTML=choices.map((a,i)=>a.name.toLowerCase().includes(q.toLowerCase())?'<button class="nav" onclick="addStore('+i+')">'+icon('plus')+esc(a.name)+'</button>':'').join('')||'<p>Aucune application à ajouter.</p>'
+}
+function addStore(i){$('#addBox').close();send('store',choices[i].id)}
+function load(g,part,force=false){
+ let id=appOf(g);if(!id||busy[id+part]||(!force&&data[id]?.[part]))return
+ busy[id+part]=true;send('info',id,{part,force:force?'1':'0'})
+}
+function openGame(i){scroll=window.scrollY;current=games[i];tab='about';for(let t of ['about','reviews','news'])load(current,t);render();window.scrollTo(0,0)}
+function edit(){$('#gameName').value=nameOf(current);$('#app').value=appOf(current);$('dialog').showModal()}
+$('form').onsubmit=e=>{e.preventDefault();let p=pref(current);p.title=$('#gameName').value.trim();p.app=$('#app').value;save();$('dialog').close();for(let t of ['about','reviews','news'])load(current,t);render()}
+function content(){
+ let g=current,id=appOf(g),d=info(g),a=about(g),r=d.reviews,q=r?.query_summary,n=d.news,fort=g.name=='Fortnite'
+ $('.tabs').innerHTML=Object.entries({about:'Présentation',reviews:'Avis',news:'Actualités',more:'Mon jeu',media:'Médias'}).map(([k,t])=>'<button class="'+(k==tab?'active':'')+'" onclick="tab=\''+k+'\';content()">'+t+'</button>').join('')+(id&&!['more','media'].includes(tab)?'<button class="refresh" title="Actualiser" onclick="load(current,tab,true);content()">'+icon('refresh')+'</button>':'')
+ if(tab=='more'||tab=='media'){extraDetails(g);return}
+ let link=id||fort?'<button class="link" onclick="send(\'external\',current.id,{app:appOf(current),part:tab})">'+(id?'Voir sur Steam':tab=='news'?'Actualités Fortnite':'Voir sur Epic Games')+icon('out')+'</button>':''
+ let msg=!id?(fort?'Consulte la page officielle de Fortnite pour les informations et les évaluations disponibles.':'Ajoute un identifiant Steam dans « Modifier la fiche » pour afficher les informations de la communauté.'):busy[id+tab]?'Chargement depuis Steam…':'Aucune donnée disponible pour cette rubrique.'
+ if(!id&&g.official){link='<button class="link" onclick="officialPage()">Actualités officielles '+icon('out')+'</button>';msg=tab=='reviews'?'Aucun avis Steam disponible pour ce jeu.':'Consulte les dernières annonces sur le site officiel du jeu.'}
+ let html=""
+ if(tab=='about'){
+ let fields=[['Plateforme',g.platform],['Studio',a.developers?.join(', ')],['Sortie',a.release_date?.date],[g.platform=='Steam'?'Build installé':'Version',g.version],['Dernier lancement',pref(g).last?date(pref(g).last/1000):'']]
+ html='<h3>À propos</h3><p>'+(clean(a.short_description)||esc(g.description)||(fort?'Retrouve les modes Battle Royale, les expériences créatives et les îles de la communauté dans Fortnite.':g.name=='Rocket League'?'Pilote une voiture propulsée par des fusées et marque des buts en équipe.':msg))+'</p><div class="fields">'+fields.filter(x=>x[1]).map(([k,v])=>'<div><small>'+k+'</small>'+esc(v)+'</div>').join('')+'</div><small>Dossier d’installation</small><br>'+esc(g.folder)+'<p>'+(g.platform=='Epic Games'&&!epicReady?'Epic Games Launcher doit être installé pour démarrer le jeu.':'')+'</p>'
+ }else if(tab=='reviews'&&q?.total_reviews){
+ html='<h2>'+Math.round(q.total_positive/q.total_reviews*100)+' % d’avis positifs</h2><small>'+q.total_reviews.toLocaleString(locale)+' avis Steam en français</small>'+(r.reviews||[]).map(v=>'<div class="panel"><b style="color:'+(v.voted_up?'var(--mint)':'#ffb6a9')+'">'+(v.voted_up?'Recommandé':'Non recommandé')+'</b> · <small>'+date(v.timestamp_created)+'</small><p>'+clean(v.review.slice(0,1200))+(v.review.length>1200?'…':'')+'</p></div>').join('')
+ }else if(tab=='news'&&n?.length){
+ html=n.map(v=>'<div class="panel"><small>'+date(v.date)+' · Steam</small><h3>'+esc(v.title)+'</h3><p>'+clean(v.contents)+'</p></div>').join('')
+ }else html='<p>'+msg+'</p>'
+ $('.content').innerHTML=html+'<div class="row">'+link+'<small>'+(d[tab+'err']?'Connexion indisponible. ':'')+(d[tab+'stamp']?'Données du '+new Date(d[tab+'stamp']).toLocaleString(locale):'')+'</small></div>'
+ if(tab=='about'&&g.platform!='Local')$('.content').insertAdjacentHTML('afterbegin','<div class="row" style="margin-bottom:1em">'+updateButton(g)+'<small id="detailState"></small></div>');detailState()
+}
+$('#scan').innerHTML=icon('refresh')+'Actualiser';$('#scan').onclick=()=>{toast('Recherche des jeux…');send('scan')}
+document.onkeydown=e=>{if(!readyFIT)return;if(e.ctrlKey&&e.key.toLowerCase()=='k'){e.preventDefault();quickFind();return}if(document.querySelector('dialog[open]'))return;if(e.key=='F11'){e.preventDefault();send('screen');return}if(e.key=='Escape'&&!current&&full&&!query){send('screen');return}if(e.key=='Escape'&&current)back();if(e.key=='/'&&!current&&!['INPUT','TEXTAREA'].includes(e.target.tagName)){e.preventDefault();$('header input').focus()}}
+document.onpointermove=e=>{let b=e.target.closest('.hero,.art');if(b){let r=b.getBoundingClientRect();b.style.setProperty('--x',e.clientX-r.left+'px');b.style.setProperty('--y',e.clientY-r.top+'px')}}
+chrome.webview.addEventListener('message',({data:m})=>{
+ if(m.welcome){welcome(m.welcome);return}if(pcMessage(m))return;
+ if(m.notice){toast(m.notice);return}
+ if(m.statuses){receiveStatus(m.statuses);return}
+ if(m.choices){choices=m.choices;showChoices('');return}if(m.error)return toast(m.error)
+ if(m.screen!==undefined){full=m.screen;windowLabel();return}
+ if(m.games){
+ full=m.full;
+ if(games.length)toast('Bibliothèque actualisée · '+m.games.length+' jeux')
+ let initial=!games.length;epicReady=m.epicReady;games=m.games;games.forEach((g,i)=>g.i=i);boot(initial);send('status')
+ games.filter(g=>!pref(g).hidden&&appOf(g)&&(!g.cover||!g.hero)).forEach((g,i)=>setTimeout(()=>load(g,'about'),i*850));return
+ }
+ if(m.played){let g=games.find(x=>x.id==m.played);pref(g).last=Date.now();save();nav();toast('Lancement demandé · '+nameOf(g));if(current&&!['media','more'].includes(tab))content();else if(!current){index=0;showList()}return}
+ let {id,part}=m,d=data[id]??={};busy[id+part]=false;d[part+'err']=m.failed
+ if(m.raw){let v=JSON.parse(m.raw);d[part]=part=='about'?v[id]?.data:part=='reviews'?v.response:v.appnews?.newsitems;d[part+'stamp']=m.stamp}
+ if(!current&&page=='Accueil'&&part=='news')newsBlock();if(current&&appOf(current)==id&&part=='about'&&tab=='media')extraDetails(current);if(current&&appOf(current)==id&&!['more','media'].includes(tab)){if(part=='about'){$('.hero').outerHTML=banner(current);dynamic(current)}content()}
+ if(!current&&page!='Accueil'&&part=='about'&&games.length&&document.querySelector(".hero")&&appOf(featured()[index]||games[0])==id)document.querySelector(".hero").outerHTML=banner(featured()[index]||games[0]);if(!current&&part=='about')for(let g of games.filter(x=>appOf(x)==id)){let el=$('#a'+g.i);if(el)el.innerHTML=art(g)}
+})
+Object.assign(paths,{riot:'M3 9l15-6 3 2v13h-4L15 9l1 9h-3l-2-8 1 8H9L7 11l1 7H5z M10 21h11',xbox:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0 M5 5q9 3 14 14 M19 5Q10 8 5 19',palette:'M12 2a10 10 0 1 0 0 20c4 0-1-6 4-6h2c6 0 5-14-6-14 M7 11h.2M10 7h.2M15 7h.2M18 11h.2',min:'M4 13h16',exit:'M5 5l14 14M19 5 5 19',screen:'M3 9V3h6 M15 3h6v6 M21 15v6h-6 M9 21H3v-6',reduce:'M3 9h6V3 M15 3v6h6 M21 15h-6v6 M9 21v-6H3',poster:'M3 4h7v16H3z M14 4h7v16h-7z',wide:'M2 5h20v14H2z',cinema:'M2 4h20v16H2z M2 8h20M2 16h20',check:'M4 12l5 5 11-11'})
+const presets=[['Volt','#101113','#c1ff56'],['Ultraviolet','#12101f','#bd9aff'],['Lagune','#08191d','#52e7e2'],['Braise','#1b1010','#ff9067'],['Minuit','#090f21','#7cafff'],['Porcelaine','#f1f2f6','#5233cd'],['Carbon','#18191b','#e2e4e9'],['Neon','#140a25','#df61ff'],['Aurora','#051b25','#65ffd1'],['Frost','#edf6fc','#1354bb'],['Crimson','#140d10','#ff495e'],['OLED','#000000','#f4f3fc'],['Dynamic','#101114','#76c5ff']]
+const defaults={tone:0,bg:presets[0][1],accent:presets[0][2],layout:'wide',shape:'soft',size:100,width:100,motion:true}
+let styleFit={...defaults,...JSON.parse(localStorage.fitStyle||'{}')},full=true
+const looks={wide:'Panorama',poster:'Affiches',cinema:'Cinéma'}
+function luminance(c){let [r,g,b]=c.match(/\w\w/g).map(x=>parseInt(x,16)/255).map(x=>x<=.04?x/12.92:((x+.055)/1.055)**2.4);return r*.2126+g*.7152+b*.0722}
+function applyStyle(){
+ let s=styleFit,b=document.body,light=luminance(s.bg)>.24,ink=luminance(s.accent)>.18?'#10110f':'#ffffff'
+ b.dataset.tone=s.tone;b.classList.toggle('light',light);b.classList.toggle('still',!s.motion)
+ b.dataset.shape=s.shape;b.dataset.layout=s.layout
+ for(let [k,v] of Object.entries({bg:s.bg,accent:s.accent,ink,scale:s.size/100,density:s.width/100,mint:Math.abs(luminance(s.accent)-luminance(s.bg))<.21?(light?'#191921':'#f9f9ff'):s.accent}))b.style.setProperty('--'+k,v)
+ localStorage.fitStyle=JSON.stringify(s)
+}
+function update(k,v){
+ styleFit[k]=v;applyStyle()
+ if(k=='layout'||k=='shape'){if(!current)showList();if($('#settings').open)panel()}
+ if(k=='accent'||k=='bg'){styleFit.tone=-1;document.querySelectorAll('.preset').forEach(el=>el.classList.remove('chosen'))}
+}
+function setTone(i){let [,bg,accent]=presets[i];Object.assign(styleFit,{tone:i,bg,accent});applyStyle();panel()}
+function settings(){panel();$('#settings').showModal()}
+function oldPanel(){
+ let s=styleFit
+ $('#settings').innerHTML='<div class="row heading"><h2>Apparence</h2><button aria-label="Fermer" onclick="$(\'#settings\').close()">'+icon('exit')+'</button></div><h4>Thèmes</h4><div class="presets">'+presets.map(([n,b,a],i)=>'<button class="preset '+(s.tone==i?'chosen':'')+'" onclick="setTone('+i+')"><span style="background:'+b+';color:'+a+'"><i></i><b></b></span>'+n+'</button>').join('')+'</div><div class="colors">'+[['accent','Accent'],['bg','Fond']].map(([k,n])=>'<label>'+n+'<input type="color" aria-label="'+n+'" value="'+s[k]+'" oninput="update(\''+k+'\',this.value)"></label>').join('')+'</div><h4>Format des jeux</h4>'+layoutButtons(true)+'<h4>Forme des cartes</h4><div class="segments">'+[['soft','Arrondie'],['sharp','Carrée'],['glass','Verre']].map(([k,n])=>'<button class="'+(s.shape==k?'chosen':'')+'" onclick="update(\'shape\',\''+k+'\')">'+n+'</button>').join('')+'</div>'+[['size','Taille du texte',90,125],['width','Taille des cartes',75,135]].map(([k,n,min,max])=>'<label class="slider">'+n+'<output>'+s[k]+' %</output><input type="range" min="'+min+'" max="'+max+'" step="5" value="'+s[k]+'" oninput="this.previousElementSibling.innerText=this.value+\' %\';update(\''+k+'\',+this.value)"></label>').join('')+'<label class="toggle">Animations et introduction<input type="checkbox" '+(s.motion?'checked':'')+' onchange="update(\'motion\',this.checked)"></label><div class="row foot"><button onclick="styleFit={...defaults};applyStyle();panel();render()">Réinitialiser</button><button class="primary" onclick="$(\'#settings\').close()">Terminé</button></div>'
+}
+function layoutButtons(labels=false){return '<div class="segments">'+Object.entries(looks).map(([k,n])=>'<button title="'+n+'" aria-label="'+n+'" class="'+(styleFit.layout==k?'chosen':'')+'" onclick="update(\'layout\',\''+k+'\')">'+icon(k)+(labels?n:'')+'</button>').join('')+'</div>'}
+function winButton(k,n,s=k){return '<button id="w'+k+'" title="'+n+'" aria-label="'+n+'" onclick="send(\''+k+'\')">'+icon(s)+'</button>'}
+function toolsBar(){return '<div id="tools">'+winButton('min','Réduire')+winButton('screen',full?'Quitter le plein écran (F11)':'Plein écran (F11)',full?'reduce':'screen')+winButton('exit','Quitter FIT')+'</div>'}
+function windowLabel(){let b=$('#wscreen');b.innerHTML=icon(full?'reduce':'screen');b.title=full?'Quitter le plein écran (F11)':'Plein écran (F11)';b.setAttribute('aria-label',b.title)}
+function jump(i){index=i;if(page=='Accueil')return homePage();$('.hero').outerHTML=banner(featured()[i])}
+function strip(){
+ let all=featured(),count=Math.min(4,all.length)
+ return '<div class="strip">'+Array.from({length:count},(_,j)=>{let i=(Math.floor(index/count)*count+j)%all.length,g=all[i];return '<button class="'+(i==index?'selected':'')+'" title="'+esc(nameOf(g))+'" onclick="jump('+i+')">'+art(g,false,true)+'</button>'}).join('')+'</div>'
+}
+const urls=new Map(),bad=new Set()
+function nextImg(el){
+ let arr=urls.get(el.dataset.art);bad.add(el.getAttribute('src'))
+ let next=arr?.find(x=>!bad.has(x))
+ if(next)el.src=next;else el.remove()
+}
+function art(g,hero=false,thumb=false){
+ let custom=asset(pref(g)[hero?'hero':'cover']);if(custom)return '<img alt="" src="'+custom+'">';if(g.badge&&!appOf(g))return '<span class="badgeArt" style="--tone:'+({riotvalorant:'#cc223f',riotleague_of_legends:'#087a93',riotteamfighttactics:'#9e5a19'}[g.id]||'#367336')+'"><img alt="" src="'+g.badge+'">'+(hero?'':esc(nameOf(g)))+'</span>'
+ let a=about(g),id=appOf(g),base=id?'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/'+id+'/':'',wide=a.header_image||(id?base+'header.jpg':null),land=g.hero||a.screenshots?.[0]?.path_full||a.background_raw||a.background
+ let key=g.i+'-'+(hero?'hero':thumb?'thumb':styleFit.layout)
+ let candidates=hero?[land,a.background_raw,g.cover,wide]:thumb?[g.cover,wide,land]:styleFit.layout=='poster'?[id&&base+'library_600x900_2x.jpg',id&&base+'library_600x900.jpg',g.poster,land,g.cover,wide]:styleFit.layout=='cinema'?[land,g.cover,wide]:[wide?.replace(/header\.jpg.*/,'header_2x.jpg'),g.cover,wide,land]
+ if(g.cover&&!hero&&styleFit.layout=='wide'&&innerWidth*devicePixelRatio<2400)candidates.unshift(g.cover);let list=[...new Set(candidates.filter(x=>x&&!bad.has(x)&&(!pc.offline||x.startsWith('https://art.fit.invalid/art/')||x.startsWith('data:'))))];urls.set(key,list)
+ return (hero?'':esc(nameOf(g)))+(list.length?'<img alt="" '+(hero||thumb?'':'loading="lazy"')+' data-art="'+key+'" src="'+esc(list[0])+'" onerror="nextImg(this)">':'')
+}
+/*pcjs*/
+$('#custom').innerHTML=icon('palette')+'Apparence'
+applyStyle()
+if(!styleFit.motion||matchMedia('(prefers-reduced-motion: reduce)').matches)$('#intro').remove()
+else setTimeout(()=>$('#intro')?.remove(),2050)
+$('#settings').addEventListener('click',e=>{if(e.target==$('#settings')&&e.clientX<$('#settings').getBoundingClientRect().left)$('#settings').close()})
+
+
+setInterval(()=>send('status'),30000)
+window.addEventListener('focus',()=>{if(games.length)send('status')})
+/*languages*/
+send('hello')
+</script></html>
+
+
+
+
